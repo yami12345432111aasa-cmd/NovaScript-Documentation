@@ -1,0 +1,79 @@
+site_name: Nova Script
+site_description: Documentación del lenguaje de scripting de Nova Engine
+site_url: ""
+repo_name: Nova Engine
+# Completar cuando se conozca la URL real:
+# repo_url: https://github.com/USUARIO/REPOSITORIO
+
+theme:
+  name: material
+  language: es
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: slate
+      primary: blue
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: Cambiar a tema claro
+    - scheme: default
+      primary: blue
+      accent: cyan
+      toggle:
+        icon: material/weather-night
+        name: Cambiar a tema oscuro
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - tables
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.tabbed:
+      alternate_style: true
+
+plugins:
+  - search
+
+nav:
+  - Inicio: index.md
+  - Primeros pasos:
+      - Visión general: introduccion/index.md
+      - Estado del lenguaje: introduccion/estado.md
+  - Lenguaje:
+      - Sintaxis: sintaxis/index.md
+      - Variables: variables/index.md
+      - Tipos de datos: variables/tipos.md
+      - Funciones: funciones/index.md
+      - Objetos y escenas: objetos-escenas/index.md
+  - Sistemas del motor:
+      - Eventos: eventos/index.md
+      - Triggers: eventos/triggers.md
+      - Movimiento: api/movimiento.md
+      - Cámara: api/camara.md
+      - Inspector: editor/inspector.md
+  - Herramientas:
+      - Nova Script Intelligence: herramientas/intelligence.md
+      - Diagnósticos: herramientas/diagnosticos.md
+  - Referencia:
+      - Glosario: referencia/glosario.md
+      - Decisiones pendientes: referencia/decisiones-pendientes.md
+  - Ejemplos:
+      - Movimiento y cámara: ejemplos/jugador.md
+      - Trigger y cinemática: ejemplos/trigger-cinematica.md
+  - Proyecto:
+      - Arquitectura: proyecto/arquitectura.md
+      - Bibliotecas: proyecto/bibliotecas.md
+      - Contribuir: contribuir.md
