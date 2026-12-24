@@ -19,10 +19,12 @@ jobs:
           ARCHIVE="NovaScript-Documentation.zip"
           test -f "$ARCHIVE" || { echo "No se encontró $ARCHIVE en la raíz del repositorio."; exit 1; }
           mkdir -p /tmp/nova-docs-pack
-          unzip -q "$ARCHIVE" -d /tmp/nova-docs-pack
-          cp -a /tmp/nova-docs-pack/NovaScript-Documentation/. .
-          rm -f "$ARCHIVE"
+                    unzip -q "$ARCHIVE" -d /tmp/nova-docs-pack
 
+          rm -f /tmp/nova-docs-pack/NovaScript-Documentation/.github/workflows/documentation.yml
+
+          cp -a /tmp/nova-docs-pack/NovaScript-Documentation/. .
+          
       - name: Commit generated repository structure
         run: |
           git config user.name "github-actions[bot]"
